@@ -24,3 +24,5 @@ npm test
 - Une URL contenant `timeout` simule un délai dépassé.
 - Une URL contenant `invalid` simule un rejet serveur.
 # testtoutou
+
+NightDev run test OK
